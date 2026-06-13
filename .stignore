@@ -1,0 +1,23 @@
+# 排除 Python 缓存
+__pycache__/
+*.pyc
+
+# 排除虚拟环境（每台电脑各自安装）
+.venv/
+venv/
+
+# 排除运行时数据（Mac mini 自动生成，Windows 不需要）
+data/scan_cache.json
+data/worker.pid
+data/.reload_strategies
+
+# 排除 IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 排除 Syncthing 冲突文件
+*.sync-conflict-*
+~syncthing~*
+*.tmp

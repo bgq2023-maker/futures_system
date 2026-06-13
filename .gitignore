@@ -1,0 +1,32 @@
+# Secrets and local runtime config
+config.yaml
+.env
+.env.*
+
+# Runtime data
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.pid
+
+# Python cache and virtualenvs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS / IDE / sync metadata
+.DS_Store
+.idea/
+.vscode/
+.stfolder/
+*.sync-conflict-*
+~syncthing~*
+
+# Generated experiment assets
+pet-runs/
